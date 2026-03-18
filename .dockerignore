@@ -1,0 +1,14 @@
+.git
+.env
+node_modules
+vendor
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+phpunit.xml
+.editorconfig
+.styleci.yml
+docker-compose.yml
+Dockerfile
+.env.production.txt

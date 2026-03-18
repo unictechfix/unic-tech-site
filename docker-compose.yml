@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sriunictec-app:latest
+    container_name: sriunictec-app
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    environment:
+      - APP_NAME="SRI UNIC TECHNOLOGIES"
+      - APP_ENV=production
+      - APP_DEBUG=false
+      - APP_URL=http://localhost
+    # volumes:
+    #   - ./.env:/var/www/html/.env
